@@ -1,0 +1,5 @@
+# executáveis e objetos
+uf
+*.o
+*.exe
+a.out
