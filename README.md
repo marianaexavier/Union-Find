@@ -126,4 +126,4 @@ Consulta 2 9: INVALIDA (indice fora de 0..4)
 
 ## Vídeo
 
-(a preencher)
+[Union-Find (Conjuntos Disjuntos)](https://youtu.be/W-xlrc6Aosc)
